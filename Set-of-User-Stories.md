@@ -54,7 +54,7 @@ An MVP solution that will allow multiple users to play the Quarantine Sneaker Ga
 
 **Then** results are shown.
 
-# Subtasks
+### Subtasks
 * Decide which client-side MVC system to use (React, Angular, etc)
 * Create initial web app project
 * Add simple user authentication to project
