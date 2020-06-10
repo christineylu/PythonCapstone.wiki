@@ -10,23 +10,23 @@ An MVP solution that will allow multiple users to play the Quarantine Sneaker Ga
 
 # Details
 
-## 
-**User Story Title**: Sensor(s) used to capture data about the bird's look and sound
+## WebApp
+**User Story Title**: Authentication
 
-**Priority**: [TBD1]
+**Priority**: I
 
-**Level of Effort (LOE) Estimate**: [TBD1loe]
+**Level of Effort (LOE) Estimate**: [TBD]
 
-**As a hardware engineer**, **I want** to purchase and setup a cost-effective set of sensors and compute hardware to at least take video or intervaled images of the bird feeder's land pad for the birds,
-**So that I** can have data from which to analyze and determine visiting bird.
+**As a web developer**, **I want** to create an instance of the quarantine board game with API calls
+**So that I** can have multiple players enter and play while socially distant.
 
 **AC**
 
-**Given** low-cost and quick to setup needs,
+**Given** API calls
 
-**When** installed,
+**When** entered,
 
-**Then** video or pictures are sent to a server to be analyzed.
+**Then** user authentication will allow players to enter.
 
 ### Sub-tasks
 * Procure edge PC
@@ -60,21 +60,4 @@ An MVP solution that will allow multiple users to play the Quarantine Sneaker Ga
 * Add simple user authentication to project
 * ...
 
-## Computer Vision Machine Learning
-**User Story Title**: CV Analysis of Bird Images
-
-**Priority**: [TBD3]
-
-**Level of Effort (LOE) Estimate**: [TBD3loe]
-
-**As a software engineer**, **I want** to analyze all the bird images and build an inference model,
-**So that I** can identity which bird type has visited the bird feeder.
-
-**AC**
-
-**Given** set of bird images,
-
-**When** motion is detected at the bird feeder,
-
-**Then** the type of visiting bird is identified.
 
