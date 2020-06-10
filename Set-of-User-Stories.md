@@ -7,11 +7,10 @@ An MVP solution that will allow multiple users to play the Quarantine Sneaker Ga
 
 # Set of User Stories
 
-[[BIRD-010] - Setup basic SPA web site](https://github.com/robmarano/bird-watcher/wiki/%5BBIRD-010%5D---Setup-basic-SPA-web-site)
 
 # Details
 
-## Hardware and Sensor(s)
+## 
 **User Story Title**: Sensor(s) used to capture data about the bird's look and sound
 
 **Priority**: [TBD1]
@@ -43,7 +42,7 @@ An MVP solution that will allow multiple users to play the Quarantine Sneaker Ga
 
 **Level of Effort (LOE) Estimate**: [TBD2loe]
 
-**As a software engineer**, **I want** to present the results of the analysis in a simple web app (name/picture of bird type, frequency of visits, etc,
+**As a software engineer**, **I want** to present the game of the 
 
 **So that I** can have data from which to analyze and determine visiting bird.
 
@@ -51,7 +50,7 @@ An MVP solution that will allow multiple users to play the Quarantine Sneaker Ga
 
 **Given** a simple browser,
 
-**When** user logs in,
+**When** players enter game,
 
 **Then** results are shown.
 
