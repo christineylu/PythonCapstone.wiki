@@ -1,6 +1,6 @@
 ## LOE: 4 hr
 
-**As a** product manager,
+**As a** product owner for the quarantine sneaker game
 
 **I want to** flush out user stories and sprints for the development of the quarantine sneaker game
 
