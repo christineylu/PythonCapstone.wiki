@@ -30,7 +30,7 @@ Kanban board and Sprint Planning Overview filled
 > * [[QSG - 023]]() Admin portal: Collection of game rooms + create new room with password
 > * [[QSG - 024]]() User portal: Create an account: username + password; forgot password
 > * [[QSG - 025]]() Logged in user page + game access
-> * [[QSG - 026]]() Lorem Ipsum Dolor
+> * [[QSG - 026]]() Architect the database + Storage required
 * [QSG - 03X] Scorekeeping (Tally + Statistics)
 > * [[QSG - 030]]() Create UI/UX of container to collect scores per player per round
 > * [[QSG - 031]]() Link API calls to container to tally scores per player per round
