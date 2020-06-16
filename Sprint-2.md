@@ -13,8 +13,9 @@ Kanban board and Sprint Planning Overview filled
 
 [Kanban](https://github.com/christineylu/PythonCapstone/projects/1)
 * [QSG - 01X] Web App (UI/UX)
-> * [[QSG - 010]](https://github.com/christineylu/PythonCapstone/projects/1#card-39879089) Create Web App Container
-
+> * [[QSG - 010]](https://github.com/christineylu/PythonCapstone/projects/1#card-39879089) Create the Web App Container
+> * [[QSG - 011]](https://github.com/christineylu/PythonCapstone/projects/1#card-39879666) Create the UI/UX for the Web App
+> * [[QSG - 012]](https://github.com/christineylu/PythonCapstone/projects/1#card-39879089) Create the Web App Container
 * [QSG - 02X] Authentication (Permissioning)
 * [QSG - 03X] Scorekeeping (Tally + Statistics)
 * [QSG - 04X] Dealer functionality
