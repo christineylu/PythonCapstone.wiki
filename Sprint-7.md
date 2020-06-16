@@ -9,7 +9,7 @@
 ## AC:
 Settings panel that allows different instances of the game to be created and customized for the players
 
-## Technical Details
+## Technical Details 
 
 * [QSG - 04X] Admin (Dealer) functionality
 > * [[QSG - 040]]() Admin game view UI/UX
