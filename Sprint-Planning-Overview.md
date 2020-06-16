@@ -3,7 +3,7 @@
 
 ## [Sprint 1](https://github.com/christineylu/PythonCapstone/wiki/Sprint-1)
 Week of 6/10/20
-## Sprint 2
+## [Sprint 2](https://github.com/christineylu/PythonCapstone/wiki/Sprint-2)
 Week of 6/17/20 - HW 1
 ## Sprint 3
 Week of 6/24/20
