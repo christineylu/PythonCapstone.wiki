@@ -1,4 +1,4 @@
-## LOE: 6 hr
+## LOE: 4 hr
 
 **As a** compliance manager for the quarantine sneaker game
 
