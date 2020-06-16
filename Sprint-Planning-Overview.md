@@ -1,7 +1,7 @@
 # Sprint Planning Overview
 
 
-## [Sprint 1](ldkfj)
+## [Sprint 1](https://github.com/christineylu/PythonCapstone/wiki/Sprint-1)
 Week of 6/10/20
 ## Sprint 2
 Week of 6/17/20 - HW 1
