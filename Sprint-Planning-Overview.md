@@ -1,4 +1,4 @@
-# Overall Sprint Planning
+# Sprint Planning Overview
 
 
 ## [Sprint 1](ldkfj)
