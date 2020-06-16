@@ -49,10 +49,13 @@ An MVP solution that will allow multiple users to play the Quarantine Sneaker Ga
 
 * [QSG - 05X] Player functionality
 > * [[QSG - 050]]() Player game view UI/UX
+
 As a player, I want to {view and understand the sneakers that have launched}, So that I {build the most valuable collection}.
-AC: Given {the sneakers have launched for the week}, When {I hover over a sneaker card} Then {a magnified view of the card appears (genie)}
+**AC:** Given {the sneakers have launched for the week}, When {I hover over a sneaker card} Then {a magnified view of the card appears (genie)}
+
 As a player, I want to {select the most valuable sneaker card I can afford}, So that I {can multiply the value of my collection}. 
-AC: Given {the amount of money I can spend} When {I confirm a sneaker} Then {the sneaker enters my collection}
+**AC:** Given {the amount of money I can spend} When {I confirm a sneaker} Then {the sneaker enters my collection}
+
 > * [[QSG - 051]]() Player hand view (unique to instance)
 
 > * [[QSG - 052]]() Player collection storage (unique to instance)
