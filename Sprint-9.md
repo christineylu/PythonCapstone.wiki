@@ -11,8 +11,8 @@ Table of scores to allow continuous count of lead player
 
 ## Technical Details 
 
-* [QSG - 03X] Scorekeeping (Tally + Statistics)
-> * [[QSG - 030]]() Create UI/UX of container to collect scores per player per round
-> * [[QSG - 031]]() Link API calls to container to tally scores per player per round
-> * [[QSG - 032]]() Lorem Ipsum Dolor
-> * [[QSG - 033]]() Lorem Ipsum Dolor
+* [QSG - 03XX] Scorekeeping (Tally + Statistics)
+> * [[QSG - 0300]]() Create UI/UX of container to collect scores per player per round
+> * [[QSG - 0310]]() Link API calls to container to tally scores per player per round
+> * [[QSG - 0320]]() Lorem Ipsum Dolor
+> * [[QSG - 0330]]() Lorem Ipsum Dolor
