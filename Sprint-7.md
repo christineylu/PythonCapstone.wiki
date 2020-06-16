@@ -11,8 +11,8 @@ Settings panel that allows different instances of the game to be created and cus
 
 ## Technical Details 
 
-* [QSG - 04X] Admin (Dealer) functionality
-> * [[QSG - 040]]() Admin game view UI/UX
-> * [[QSG - 041]]() Admin functionality - shuffle + deal
-> * [[QSG - 042]]() Lorem Ipsum Dolor
-> * [[QSG - 043]]() Lorem Ipsum Dolor
+* [QSG - 04XX] Admin (Dealer) functionality
+> * [[QSG - 0400]]() Admin game view UI/UX
+> * [[QSG - 0410]]() Admin functionality - shuffle + deal
+> * [[QSG - 0420]]() Lorem Ipsum Dolor
+> * [[QSG - 0430]]() Lorem Ipsum Dolor
