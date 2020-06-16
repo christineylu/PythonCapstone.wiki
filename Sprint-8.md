@@ -11,8 +11,9 @@ Player-only view vs. opponent view of board
 
 ## Technical Details 
 
-* [QSG - 05X] Player functionality
-> * [[QSG - 050]]() Player game view UI/UX
-> * [[QSG - 051]]() Player hand view (unique to instance)
-> * [[QSG - 052]]() Player collection storage (unique to instance)
-> * [[QSG - 053]]() Lorem Ipsum Dolor
+* [QSG - 05XX] Player functionality
+> * [[QSG - 0500]]() Player game view UI/UX
+> * [[QSG - 0510]]() Player hand view (unique to instance)
+> * [[QSG - 0520]]() Player collection storage (unique to instance)
+> * [[QSG - 0530]]() Lorem Ipsum Dolor
+
