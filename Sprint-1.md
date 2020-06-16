@@ -10,4 +10,5 @@ Kanban board and Sprint Planning Overview filled
 ## Technical Details
 
 [Kanban](https://github.com/christineylu/PythonCapstone/projects/1)
+
 [Sprint Planning](https://github.com/christineylu/PythonCapstone/wiki/Sprint-Planning-Overview)
