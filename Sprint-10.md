@@ -11,4 +11,5 @@ Play a successful round of the QSG with peers
 
 ## Technical Details 
 
-TBD
+* Final presentation and MVP process & capability review with with Q&A 
+* Final source code stored in GitHub repo, GitHub wiki, and review with Q&A 
