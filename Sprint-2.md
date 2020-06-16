@@ -19,8 +19,8 @@ Kanban board and Sprint Planning Overview filled
 > * [[QSG - 013]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201536) Create UI/UX for the Player portal 
 > * [[QSG - 014]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201720) Create UI/UX for Game play
 > * [[QSG - 015]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201739) Chat box functionality
-> * [[QSG - 016]]() Create Style Guide for UI / UX
-> * [[QSG - 017]]() Link Admin functionalities to Admin Portal
+> * [[QSG - 016]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201844) Create Style Guide for UI / UX
+> * [[QSG - 017]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201843) Link Admin functionalities to Admin Portal
 > * [[QSG - 018]]() Link Player functionalities to Player Portal
 > * [[QSG - 019]]() Link Scorekeeping functionality to Game Play
 * [QSG - 02X] Authentication (Permissioning)
