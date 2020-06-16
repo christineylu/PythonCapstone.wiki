@@ -30,12 +30,19 @@ Kanban board and Sprint Planning Overview filled
 > * [[QSG - 026]]() Lorem Ipsum Dolor
 * [QSG - 03X] Scorekeeping (Tally + Statistics)
 > * [[QSG - 030]]() Lorem Ipsum Dolor
-> * [[QSG - 030]]() Lorem Ipsum Dolor
-> * [[QSG - 030]]() Lorem Ipsum Dolor
-> * [[QSG - 030]]() Lorem Ipsum Dolor
-
+> * [[QSG - 031]]() Lorem Ipsum Dolor
+> * [[QSG - 032]]() Lorem Ipsum Dolor
+> * [[QSG - 033]]() Lorem Ipsum Dolor
 * [QSG - 04X] Dealer functionality
+> * [[QSG - 040]]() Lorem Ipsum Dolor
+> * [[QSG - 041]]() Lorem Ipsum Dolor
+> * [[QSG - 042]]() Lorem Ipsum Dolor
+> * [[QSG - 043]]() Lorem Ipsum Dolor
 * [QSG - 05X] Player functionality
+> * [[QSG - 050]]() Lorem Ipsum Dolor
+> * [[QSG - 051]]() Lorem Ipsum Dolor
+> * [[QSG - 052]]() Lorem Ipsum Dolor
+> * [[QSG - 053]]() Lorem Ipsum Dolor
 
 [Sprint Planning](https://github.com/christineylu/PythonCapstone/wiki/Sprint-Planning-Overview)
 * Sprint 1 - 2: MVP Planning and outline
