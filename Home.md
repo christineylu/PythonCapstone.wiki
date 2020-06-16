@@ -5,6 +5,8 @@ This is an originally created game that was born from quarantine lockdown.
 An MVP version of this game will allow users to deal the set of cards, persist the selection per user and tally the points scored at the end of each round as well as the overall game.
 
 ----
+## [Sprint Planning Overview] (https://github.com/christineylu/PythonCapstone/wiki/Overall-Sprint-Planning)
+
 
 As gamemaster, I want to {deal out the sneakers}, So that I {display which sneakers have been launched for the week}.
 AC: Given {the start of each full round}, When {the launch day button is clicked} Then {cards to fill in the open # of slot will be filled}
