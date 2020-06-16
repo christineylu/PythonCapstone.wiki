@@ -11,12 +11,12 @@
 
 ## [Sprint 5 - Week of 7/8/20 - HW 2](https://github.com/christineylu/PythonCapstone/wiki/Sprint-5)
 
-## [Sprint 6 - Week of 7/15/20]()
+## [Sprint 6 - Week of 7/15/20](https://github.com/christineylu/PythonCapstone/wiki/Sprint-6)
 
-## [Sprint 7 - Week of 7/22/20]()
+## [Sprint 7 - Week of 7/22/20](https://github.com/christineylu/PythonCapstone/wiki/Sprint-7)
 
-## [Sprint 8 - Week of 7/29/20 - HW3]()
+## [Sprint 8 - Week of 7/29/20 - HW3](https://github.com/christineylu/PythonCapstone/wiki/Sprint-8)
 
-## [Sprint 9 - Week of 8/5/20]()
+## [Sprint 9 - Week of 8/5/20](https://github.com/christineylu/PythonCapstone/wiki/Sprint-9)
 
 ## [Sprint 10 - Week of 8/12/20 - Final]()
