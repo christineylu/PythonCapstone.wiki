@@ -12,40 +12,40 @@ Kanban board and Sprint Planning Overview filled
 ## Technical Details
 
 [Kanban](https://github.com/christineylu/PythonCapstone/projects/1)
-* [QSG - 01X] Web App (UI/UX)
-> * [[QSG - 010]](https://github.com/christineylu/PythonCapstone/projects/1#card-39879089) Create the Web App Container
-> * [[QSG - 011]](https://github.com/christineylu/PythonCapstone/projects/1#card-39879666) Create UI/UX for the landing page
-> * [[QSG - 012]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201434) Create UI/UX for the Admin portal
-> * [[QSG - 013]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201536) Create UI/UX for the Player portal 
-> * [[QSG - 014]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201720) Create UI/UX for Game play
-> * [[QSG - 015]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201739) Chat box functionality
-> * [[QSG - 016]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201844) Create Style Guide for UI / UX
-> * [[QSG - 017]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201843) Link Admin functionalities to Admin Portal
-> * [[QSG - 018]](https://github.com/christineylu/PythonCapstone/projects/1#card-40209601) Link Player functionalities to Player Portal
-> * [[QSG - 019]]() Lorem Ipsum Dolor
+* [QSG - 01XX] Web App (UI/UX)
+> * [[QSG - 0100]](https://github.com/christineylu/PythonCapstone/projects/1#card-39879089) Create the Web App Container
+> * [[QSG - 0110]](https://github.com/christineylu/PythonCapstone/projects/1#card-39879666) Create UI/UX for the landing page
+> * [[QSG - 0120]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201434) Create UI/UX for the Admin portal
+> * [[QSG - 0130]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201536) Create UI/UX for the Player portal 
+> * [[QSG - 0140]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201720) Create UI/UX for Game play
+> * [[QSG - 0150]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201739) Chat box functionality
+> * [[QSG - 0160]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201844) Create Style Guide for UI / UX
+> * [[QSG - 0170]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201843) Link Admin functionalities to Admin Portal
+> * [[QSG - 0180]](https://github.com/christineylu/PythonCapstone/projects/1#card-40209601) Link Player functionalities to Player Portal
+> * [[QSG - 0190]]() Lorem Ipsum Dolor
 * [QSG - 02X] Authentication (Permissioning)
-> * [[QSG - 020]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201816) Homescreen (hyperlink landing page) + password access required
-> * [[QSG - 021]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201836) Password 1 = Admin Access
-> * [[QSG - 022]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201840) Password 2 = Game Access
-> * [[QSG - 023]]() Admin portal: Collection of game rooms + create new room with password
-> * [[QSG - 024]]() User portal: Create an account: username + password; forgot password
-> * [[QSG - 025]]() Logged in user page + game access
-> * [[QSG - 026]]() Architect the database + Storage required
-* [QSG - 03X] Scorekeeping (Tally + Statistics)
-> * [[QSG - 030]]() Create UI/UX of container to collect scores per player per round
-> * [[QSG - 031]]() Link API calls to container to tally scores per player per round
-> * [[QSG - 032]]() Lorem Ipsum Dolor
-> * [[QSG - 033]]() Lorem Ipsum Dolor
-* [QSG - 04X] Admin (Dealer) functionality
-> * [[QSG - 040]]() Admin game view UI/UX
-> * [[QSG - 041]]() Admin functionality - shuffle + deal
-> * [[QSG - 042]]() Lorem Ipsum Dolor
-> * [[QSG - 043]]() Lorem Ipsum Dolor
-* [QSG - 05X] Player functionality
-> * [[QSG - 050]]() Player game view UI/UX
-> * [[QSG - 051]]() Player hand view (unique to instance)
-> * [[QSG - 052]]() Player collection storage (unique to instance)
-> * [[QSG - 053]]() Lorem Ipsum Dolor
+> * [[QSG - 0200]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201816) Homescreen (hyperlink landing page) + password access required
+> * [[QSG - 0210]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201836) Password 1 = Admin Access
+> * [[QSG - 0220]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201840) Password 2 = Game Access
+> * [[QSG - 0230]]() Admin portal: Collection of game rooms + create new room with password
+> * [[QSG - 0240]]() User portal: Create an account: username + password; forgot password
+> * [[QSG - 0250]]() Logged in user page + game access
+> * [[QSG - 0260]]() Architect the database + Storage required
+* [QSG - 03XX] Scorekeeping (Tally + Statistics)
+> * [[QSG - 0300]]() Create UI/UX of container to collect scores per player per round
+> * [[QSG - 0310]]() Link API calls to container to tally scores per player per round
+> * [[QSG - 0320]]() Lorem Ipsum Dolor
+> * [[QSG - 0330]]() Lorem Ipsum Dolor
+* [QSG - 04XX] Admin (Dealer) functionality
+> * [[QSG - 0400]]() Admin game view UI/UX
+> * [[QSG - 0410]]() Admin functionality - shuffle + deal
+> * [[QSG - 0420]]() Lorem Ipsum Dolor
+> * [[QSG - 0430]]() Lorem Ipsum Dolor
+* [QSG - 05XX] Player functionality
+> * [[QSG - 0500]]() Player game view UI/UX
+> * [[QSG - 0510]]() Player hand view (unique to instance)
+> * [[QSG - 0520]]() Player collection storage (unique to instance)
+> * [[QSG - 0530]]() Lorem Ipsum Dolor
 
 [Sprint Planning](https://github.com/christineylu/PythonCapstone/wiki/Sprint-Planning-Overview)
 * Sprint 1 - 2: MVP Planning and outline
