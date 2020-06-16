@@ -1,11 +1,11 @@
 ## LOE: 4 hr
 
-**As a** product manager,
-**I want to** flush out user stories and sprints for the development of the quarantine sneaker game
+**As a** product manager,``
+**I want to** flush out user stories and sprints for the development of the quarantine sneaker game``
 **So that I** have a basic understanding of what MVP will look like when delivered in the next 9 sprints.
 
 ## AC:
-Kanban board and Sprint Planning Overview filled
+Kanban board and Sprint Planning Overview templated and outlined
 
 ## Technical Details
 
