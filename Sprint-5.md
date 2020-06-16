@@ -1,13 +1,15 @@
 ## LOE: 6 hr
 
-**As a** web developer for the quarantine sneaker game
+**As a** compliance manager for the quarantine sneaker game
 
-**I want to** set up the web instance 
+**I want to** set up the authentication instance
 
-**So that I** can begin building out the functionalities and linking UI/UX to the container.
+**So that I** can begin allowing specific access to specific users
 
 ## AC: 
-Web App running a https:\\ site that allows web developers to code out
+Password entered directs users to different entry points:
+* Administrative Portal
+* User Portal
 
 ## Technical Details
 
