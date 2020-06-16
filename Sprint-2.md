@@ -21,8 +21,8 @@ Kanban board and Sprint Planning Overview filled
 > * [[QSG - 015]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201739) Chat box functionality
 > * [[QSG - 016]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201844) Create Style Guide for UI / UX
 > * [[QSG - 017]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201843) Link Admin functionalities to Admin Portal
-> * [[QSG - 018]]() Link Player functionalities to Player Portal
-> * [[QSG - 019]]() Link Scorekeeping functionality to Game Play
+> * [[QSG - 018]](https://github.com/christineylu/PythonCapstone/projects/1#card-40209601) Link Player functionalities to Player Portal
+> * [[QSG - 019]]() Lorem Ipsum Dolor
 * [QSG - 02X] Authentication (Permissioning)
 > * [[QSG - 020]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201816) Homescreen (hyperlink landing page) + password access required
 > * [[QSG - 021]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201836) Password 1 = Admin Access
