@@ -1,4 +1,4 @@
-## LOE: 3 hr
+## LOE: 6 hr
 
 **As a** (backend?) web developer in the quarantine sneaker game
 
