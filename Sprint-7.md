@@ -1,4 +1,4 @@
-## LOE: 3 hr
+## LOE: 4 hr
 
 **As a** game master (administrator) for the quarantine sneaker game
 
