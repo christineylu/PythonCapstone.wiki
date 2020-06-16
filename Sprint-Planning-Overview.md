@@ -5,7 +5,7 @@
 
 ## [Sprint 2 - Week of 6/17/20 - HW 1](https://github.com/christineylu/PythonCapstone/wiki/Sprint-2)
 
-## [Sprint 3 - Week of 6/24/20]()
+## [Sprint 3 - Week of 6/24/20](https://github.com/christineylu/PythonCapstone/wiki/Sprint-3)
 
 ## [Sprint 4 - Week of 7/1/20]()
 
