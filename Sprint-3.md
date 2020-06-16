@@ -12,9 +12,9 @@ Wireframes for each of the web app pages
 ## Technical Details
 
 [Kanban](https://github.com/christineylu/PythonCapstone/projects/1)
-* [QSG - 01X] Web App (UI/UX)
-> * [[QSG - 011]](https://github.com/christineylu/PythonCapstone/projects/1#card-39879666) Create UI/UX for the landing page
-> * [[QSG - 012]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201434) Create UI/UX for the Admin portal
-> * [[QSG - 013]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201536) Create UI/UX for the Player portal 
-> * [[QSG - 014]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201720) Create UI/UX for Game play
-> * [[QSG - 016]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201844) Create Style Guide for UI / UX
+* [QSG - 01XX] Web App (UI/UX)
+> * [[QSG - 0110]](https://github.com/christineylu/PythonCapstone/projects/1#card-39879666) Create UI/UX for the landing page
+> * [[QSG - 0120]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201434) Create UI/UX for the Admin portal
+> * [[QSG - 0130]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201536) Create UI/UX for the Player portal 
+> * [[QSG - 0140]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201720) Create UI/UX for Game play
+> * [[QSG - 0160]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201844) Create Style Guide for UI / UX
