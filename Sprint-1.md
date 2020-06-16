@@ -1,4 +1,4 @@
-## LOE: 4 hr
+## LOE: 2 hr
 
 **As a** product owner for the quarantine sneaker game
 
