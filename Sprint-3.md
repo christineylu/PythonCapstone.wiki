@@ -1,4 +1,4 @@
-## LOE: 6 hr
+## LOE: 8 hr
 
 **As a** UI/UX designer for the quarantine sneaker game
 
