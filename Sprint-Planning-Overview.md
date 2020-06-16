@@ -19,4 +19,4 @@
 
 ## [Sprint 9 - Week of 8/5/20](https://github.com/christineylu/PythonCapstone/wiki/Sprint-9)
 
-## [Sprint 10 - Week of 8/12/20 - Final]()
+## [Sprint 10 - Week of 8/12/20 - Final](https://github.com/christineylu/PythonCapstone/wiki/Sprint-10)
