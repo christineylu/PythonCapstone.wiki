@@ -7,12 +7,8 @@ An MVP solution that will allow multiple users to play the Quarantine Sneaker Ga
 
 # Set of User Stories
 
-
-# Details
-
 ## WebApp
 
-[Kanban](https://github.com/christineylu/PythonCapstone/projects/1)
 * [QSG - 01X] Web App (UI/UX)
 > * [[QSG - 010]](https://github.com/christineylu/PythonCapstone/projects/1#card-39879089) Create the Web App Container
 > * [[QSG - 011]](https://github.com/christineylu/PythonCapstone/projects/1#card-39879666) Create UI/UX for the landing page
@@ -21,6 +17,9 @@ An MVP solution that will allow multiple users to play the Quarantine Sneaker Ga
 > * [[QSG - 014]]() Create UI/UX for Game play
 > * [[QSG - 015]]() Chat box functionality
 > * [[QSG - 016]]() Lorem Ipsum Dolor
+
+## Authentication
+
 * [QSG - 02X] Authentication (Permissioning)
 > * [[QSG - 020]]() Homescreen (hyperlink landing page) + password access required
 > * [[QSG - 021]]() Password 1 = Admin Access
@@ -29,21 +28,40 @@ An MVP solution that will allow multiple users to play the Quarantine Sneaker Ga
 > * [[QSG - 024]]() User portal: Create an account: username + password; forgot password
 > * [[QSG - 025]]() Logged in user page + game access
 > * [[QSG - 026]]() Lorem Ipsum Dolor
+
+## Scorekeeping
+
 * [QSG - 03X] Scorekeeping (Tally + Statistics)
 > * [[QSG - 030]]() Create UI/UX of container to collect scores per player per round
 > * [[QSG - 031]]() Link API calls to container to tally scores per player per round
 > * [[QSG - 032]]() Lorem Ipsum Dolor
 > * [[QSG - 033]]() Lorem Ipsum Dolor
+
+## Admin
+
 * [QSG - 04X] Admin (Dealer) functionality
 > * [[QSG - 040]]() Admin game view UI/UX
 > * [[QSG - 041]]() Admin functionality - shuffle + deal
 > * [[QSG - 042]]() Lorem Ipsum Dolor
 > * [[QSG - 043]]() Lorem Ipsum Dolor
+
+## Player
+
 * [QSG - 05X] Player functionality
 > * [[QSG - 050]]() Player game view UI/UX
+As a player, I want to {view and understand the sneakers that have launched}, So that I {build the most valuable collection}.
+AC: Given {the sneakers have launched for the week}, When {I hover over a sneaker card} Then {a magnified view of the card appears (genie)}
+As a player, I want to {select the most valuable sneaker card I can afford}, So that I {can multiply the value of my collection}. 
+AC: Given {the amount of money I can spend} When {I confirm a sneaker} Then {the sneaker enters my collection}
 > * [[QSG - 051]]() Player hand view (unique to instance)
+
 > * [[QSG - 052]]() Player collection storage (unique to instance)
+
 > * [[QSG - 053]]() Lorem Ipsum Dolor
+
+
+
+
 
 **User Story Title**: Authentication
 
@@ -65,7 +83,6 @@ An MVP solution that will allow multiple users to play the Quarantine Sneaker Ga
 ### Sub-tasks
 * ...
 
-## Web App
 **User Story Title**: Results presented in a secure web app
 
 **Priority**: [TBD2]
@@ -91,3 +108,13 @@ An MVP solution that will allow multiple users to play the Quarantine Sneaker Ga
 * ...
 
 
+As gamemaster, I want to {deal out the sneakers}, So that I {display which sneakers have been launched for the week}.
+AC: Given {the start of each full round}, When {the launch day button is clicked} Then {cards to fill in the open # of slot will be filled}
+
+As gamemaster, I want to {tally players points}, So that I {can keep track of the game to determine a winner}.
+AC: Given {the end of each player's round}, When {player ends their turn} Then {input points into scoreboard}
+
+As gamemaster, I want to {statistically derive how cards should display}, So that I {create levels for different age groups}.
+AC: Given {the difficulty level selected}, When {each round starts} Then {algorithm adjusts to easier point system}
+
+----
