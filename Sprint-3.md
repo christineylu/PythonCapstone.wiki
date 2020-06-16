@@ -6,7 +6,8 @@
 
 **So that I** can begin building out the functionalities and linking UI/UX to the container.
 
-## AC: Web App running a https:\\ site that allows web developers to code out
+## AC: 
+Web App running a https:\\ site that allows web developers to code out
 
 ## Technical Details
 
