@@ -17,13 +17,13 @@ Kanban board and Sprint Planning Overview filled
 > * [[QSG - 011]](https://github.com/christineylu/PythonCapstone/projects/1#card-39879666) Create the UI/UX for the Web App
 > * [[QSG - 012]]() Lorem Ipsum Dolor
 * [QSG - 02X] Authentication (Permissioning)
-> * [[QSG - 020]]() User enters the game via hyperlink + password
-> * [[QSG - 021]]() User creates account
-> * [[QSG - 022]]() User selects avatar for a unique instance
-> * [[QSG - 023]]() Lorem Ipsum Dolor
-> * [[QSG - 024]]() User creates account
-> * [[QSG - 025]]() User selects avatar for a unique instance
-> * [[QSG - 026]]() Lorem Ipsum Dolor
+> * [[QSG - 020]]() Homescreen (landing page) + password access required
+> * [[QSG - 021]]() Password 1 = Admin Access
+> * [[QSG - 022]]() Password 2 = Game Access
+> * [[QSG - 023]]() User enters the game via url 
+> * [[QSG - 024]]() User creates account: username + password
+> * [[QSG - 025]]() Logged in user page
+> * [[QSG - 026]]() Logged out user page
 * [QSG - 03X] Scorekeeping (Tally + Statistics)
 * [QSG - 04X] Dealer functionality
 * [QSG - 05X] Player functionality
