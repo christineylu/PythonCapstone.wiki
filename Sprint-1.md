@@ -19,3 +19,8 @@ Kanban board and Sprint Planning Overview templated and outlined
 * [QSG - 05X] Player functionality
 
 [Sprint Planning](https://github.com/christineylu/PythonCapstone/wiki/Sprint-Planning-Overview)
+* Sprint 1 - 2: MVP Planning and outline
+* Sprint 3 - 4: Solutions Architect + Web App/Auth 
+* Sprint 5 - 6: Solutions Architect + Dealer Functionality + UX/UI improvements
+* Sprint 7 - 8: Solutions Architect + Player Functionality + UX/UI improvements
+* Sprint 9 - 10: Solutions Architect + Scorekeeping Functionality + UX/UI improvements
