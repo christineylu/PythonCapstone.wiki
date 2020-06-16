@@ -4,7 +4,7 @@
 
 **I want to** flush out user stories and sprints for the development of the quarantine sneaker game
 
-**So that I** can let stakeholders know what the MVP will deliver in the next 8 sprints.
+**So that I** can let stakeholders know what will be delivered in the next 8 sprints.
 
 ## AC:
 Kanban board and Sprint Planning Overview filled
