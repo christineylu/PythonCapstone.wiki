@@ -1,15 +1,19 @@
 ## LOE: 4 hr
 
-**As a** product owner for the quarantine sneaker game
+**As a** compliance manager for the quarantine sneaker game
 
-**I want to** flush out user stories and sprints for the development of the quarantine sneaker game
+**I want to** set up the authentication instance
 
-**So that I** can let stakeholders know what the MVP will deliver in the next 8 sprints.
+**So that I** can begin allowing specific access to specific users
 
-## AC:
-Kanban board and Sprint Planning Overview filled
+## AC: 
+Password entered directs users to different entry points:
+* Administrative Portal
+* User Portal
 
 ## Technical Details
+
+[Kanban](https://github.com/christineylu/PythonCapstone/projects/1)
 
 * [QSG - 02X] Authentication (Permissioning)
 > * [[QSG - 020]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201816) Homescreen (hyperlink landing page) + password access required
