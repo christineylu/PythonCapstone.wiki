@@ -12,11 +12,11 @@ Kanban board and Sprint Planning Overview templated and outlined
 ## Technical Details
 
 [Kanban](https://github.com/christineylu/PythonCapstone/projects/1)
-* [QSG - 01X] Web App (UI/UX)
-* [QSG - 02X] Authentication (Permissioning)
-* [QSG - 03X] Scorekeeping (Tally + Statistics)
-* [QSG - 04X] Dealer functionality
-* [QSG - 05X] Player functionality
+* [QSG - 01XX] Web App (UI/UX)
+* [QSG - 02XX] Authentication (Permissioning)
+* [QSG - 03XX] Scorekeeping (Tally + Statistics)
+* [QSG - 04XX] Dealer functionality
+* [QSG - 05XX] Player functionality
 
 [Sprint Planning](https://github.com/christineylu/PythonCapstone/wiki/Sprint-Planning-Overview)
 * Sprint 1 - 2: MVP Planning and outline
