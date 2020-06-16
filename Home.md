@@ -5,7 +5,7 @@ This is an originally created game that was born from quarantine lockdown.
 An MVP version of this game will allow users to deal the set of cards, persist the selection per user and tally the points scored at the end of each round as well as the overall game.
 
 ----
-## [Sprint Planning Overview](https://github.com/christineylu/PythonCapstone/wiki/Overall-Sprint-Planning)
+## [Sprint Planning Overview](https://github.com/christineylu/PythonCapstone/wiki/Sprint-Planning-Overview)
 * Sprint 1 - 2: MVP Planning and outline
 * Sprint 3 - 4: Solutions Architect + Web App + UX/UI
 * Sprint 5 - 6: Solutions Architect + Authentication + UX/UI improvements
