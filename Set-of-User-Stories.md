@@ -3,7 +3,9 @@
 # Outcome
 An MVP solution that will allow multiple users to play the Quarantine Sneaker Game.
 
-![Design Drawing](file:///Users/christinelu/Pictures/QSneak.png)
+![](https://i.postimg.cc/QdMzFYj4/Screen-Shot-2020-06-17-at-6-16-44-PM.png)
+![](https://i.postimg.cc/Cx6QkC1F/Screen-Shot-2020-06-17-at-6-16-49-PM.png)
+![](https://i.postimg.cc/3JYVTJVH/Screen-Shot-2020-06-17-at-6-16-55-PM.png)
 
 # Set of User Stories
 
