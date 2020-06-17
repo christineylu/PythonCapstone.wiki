@@ -14,5 +14,5 @@ Settings panel that allows different instances of the game to be created and cus
 * [QSG - 04XX] Admin (Dealer) functionality
 > * [[QSG - 0400]](https://github.com/christineylu/PythonCapstone/wiki/QSG-0400) Admin game view UI/UX
 > * [[QSG - 0410]](https://github.com/christineylu/PythonCapstone/wiki/QSG-0410) Admin functionality - shuffle + deal
-> * [[QSG - 0420]]() Lorem Ipsum Dolor
-> * [[QSG - 0430]]() Lorem Ipsum Dolor
+> * [[QSG - 0420]](https://github.com/christineylu/PythonCapstone/wiki/QSG-0420) Lorem Ipsum Dolor
+> * [[QSG - 0430]](https://github.com/christineylu/PythonCapstone/wiki/QSG-0430) Lorem Ipsum Dolor
