@@ -27,10 +27,10 @@ Kanban board and Sprint Planning Overview filled
 > * [[QSG - 0200]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201816) Homescreen (hyperlink landing page) + password access required
 > * [[QSG - 0210]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201836) Password 1 = Admin Access
 > * [[QSG - 0220]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201840) Password 2 = Game Access
-> * [[QSG - 0230]]() Admin portal: Collection of game rooms + create new room with password
-> * [[QSG - 0240]]() User portal: Create an account: username + password; forgot password
-> * [[QSG - 0250]]() Logged in user page + game access
-> * [[QSG - 0260]]() Architect the database + Storage required
+> * [[QSG - 0230]](https://github.com/christineylu/PythonCapstone/projects/1#card-40209609) Admin portal: Collection of game rooms + create new room with password
+> * [[QSG - 0240]](https://github.com/christineylu/PythonCapstone/projects/1#card-40209612) User portal: Create an account: username + password; forgot password
+> * [[QSG - 0250]](https://github.com/christineylu/PythonCapstone/projects/1#card-40209615) Logged in user page + game access
+> * [[QSG - 0260]](https://github.com/christineylu/PythonCapstone/projects/1#card-40219025) Architect the database + Storage required
 * [QSG - 03XX] Scorekeeping (Tally + Statistics)
 > * [[QSG - 0300]]() Create UI/UX of container to collect scores per player per round
 > * [[QSG - 0310]]() Link API calls to container to tally scores per player per round
