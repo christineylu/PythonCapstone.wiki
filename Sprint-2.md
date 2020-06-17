@@ -32,19 +32,19 @@ Kanban board and Sprint Planning Overview filled
 > * [[QSG - 0250]](https://github.com/christineylu/PythonCapstone/projects/1#card-40209615) Logged in user page + game access
 > * [[QSG - 0260]](https://github.com/christineylu/PythonCapstone/projects/1#card-40219025) Architect the database + Storage required
 * [QSG - 03XX] Scorekeeping (Tally + Statistics)
-> * [[QSG - 0300]]() Create UI/UX of container to collect scores per player per round
-> * [[QSG - 0310]]() Link API calls to container to tally scores per player per round
+> * [[QSG - 0300]](https://github.com/christineylu/PythonCapstone/projects/1#card-40219032) Create UI/UX of container to collect scores per player per round
+> * [[QSG - 0310]](https://github.com/christineylu/PythonCapstone/projects/1#card-40219033) Link API calls to container to tally scores per player per round
 > * [[QSG - 0320]]() Lorem Ipsum Dolor
 > * [[QSG - 0330]]() Lorem Ipsum Dolor
 * [QSG - 04XX] Admin (Dealer) functionality
-> * [[QSG - 0400]]() Admin game view UI/UX
-> * [[QSG - 0410]]() Admin functionality - shuffle + deal
+> * [[QSG - 0400]](https://github.com/christineylu/PythonCapstone/projects/1#card-40219035) Admin game view UI/UX
+> * [[QSG - 0410]](https://github.com/christineylu/PythonCapstone/projects/1#card-40219162) Admin functionality - shuffle + deal
 > * [[QSG - 0420]]() Lorem Ipsum Dolor
 > * [[QSG - 0430]]() Lorem Ipsum Dolor
 * [QSG - 05XX] Player functionality
-> * [[QSG - 0500]]() Player game view UI/UX
-> * [[QSG - 0510]]() Player hand view (unique to instance)
-> * [[QSG - 0520]]() Player collection storage (unique to instance)
+> * [[QSG - 0500]](https://github.com/christineylu/PythonCapstone/projects/1#card-40219164) Player game view UI/UX
+> * [[QSG - 0510]](https://github.com/christineylu/PythonCapstone/projects/1#card-40219166) Player hand view (unique to instance)
+> * [[QSG - 0520]](https://github.com/christineylu/PythonCapstone/projects/1#card-40219256) Player collection storage (unique to instance)
 > * [[QSG - 0530]]() Lorem Ipsum Dolor
 
 [Sprint Planning](https://github.com/christineylu/PythonCapstone/wiki/Sprint-Planning-Overview)
