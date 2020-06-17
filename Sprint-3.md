@@ -16,10 +16,10 @@ Wireframes for each of the web app pages
 > * [[QSG - 0110]](https://github.com/christineylu/PythonCapstone/projects/1#card-39879666) Create UI/UX for the landing page
 > > * [Tech Detail](https://github.com/christineylu/PythonCapstone/wiki/QSG-0110)
 > * [[QSG - 0120]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201434) Create UI/UX for the Admin portal
-> > * [Tech Detail]
+> > * [Tech Detail](https://github.com/christineylu/PythonCapstone/wiki/QSG-0120)
 > * [[QSG - 0130]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201536) Create UI/UX for the Player portal 
-> > * [Tech Detail]
+> > * [Tech Detail](https://github.com/christineylu/PythonCapstone/wiki/QSG-0130)
 > * [[QSG - 0140]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201720) Create UI/UX for Game play
-> > * [Tech Detail]
+> > * [Tech Detail](https://github.com/christineylu/PythonCapstone/wiki/QSG-0140)
 > * [[QSG - 0160]](https://github.com/christineylu/PythonCapstone/projects/1#card-40201844) Create Style Guide for UI / UX
-> > * [Tech Detail]
+> > * [Tech Detail](https://github.com/christineylu/PythonCapstone/wiki/QSG-0160)
