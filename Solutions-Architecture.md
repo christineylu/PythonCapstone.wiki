@@ -41,7 +41,7 @@
 - Player must then collect the sneaker on launch day (#1 position in frame) at the end of their turn
 - Player collects a new Token at the end of each turn
 
-# Mapping required: 
+# MAPPING REQUIRED: 
 **TAGGING**
 - UNIT TYPE
 - POINT VALUE
