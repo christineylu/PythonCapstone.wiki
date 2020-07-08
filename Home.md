@@ -12,6 +12,8 @@ An MVP version of this game will allow users to deal the set of cards, persist t
 * Each player draws randomly x3 Tokens to begin the game.
 # Card Types:
 ![](https://i.postimg.cc/pdswKLyG/Picture1.png)
+![](https://i.postimg.cc/kXNhxgpQ/Picture2.png)
+![](https://i.postimg.cc/d3P4ybRN/Picture3.png)
 # **TURNS:**
 * Each player has only x2 options: Pass or play x1 Token. 
 * Player must then collect the sneaker on launch day (#1 position below) at the end of their turn.
