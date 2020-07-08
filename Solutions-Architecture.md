@@ -1,10 +1,15 @@
-Background template with positions to insert cards:
 ![Arch](https://reinvently.com/wp-content/uploads/2019/08/scheme.jpg)
-Cards drawn:
 
-Cards positioned on screen:
+Client server: Collect data / receive results
+- Action Card: BACKEND call to **TOKEN CARDS**
+- Card selected: FRONTEND call to **CARDS DRAWN**
+- Score Tally: BACKEND call to sum points of **TOKEN CARDS** + **CARDS DRAWN**
 
-Cards played:
+Frontend: HTML
+- Background template with positions to insert cards: Static board
+- Cards drawn: BACKEND call to **CARDS REMAINING** to put onto game board
+- Cards positioned on screen: CLIENT SERVER to receive BACKEND CALL for **TOKEN CARDS** action
 
-Score tallied:
-
+Backend: Python
+- Cards remaining: Sneaker cards (random) distributed to game board
+- Token card: Token cards (random) in action pile distributed to each player at the beginning of each turn
