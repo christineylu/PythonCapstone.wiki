@@ -23,6 +23,7 @@
 - Sneaker Cards
 
 # Database: MySQL
+- [MySQLdb](https://pypi.org/project/MySQL-python/1.2.5/)
 - User instance to persist
 - User score to persist and tally
 - Game instance to persist
