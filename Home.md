@@ -15,3 +15,5 @@ An MVP version of this game will allow users to deal the set of cards, persist t
 * Sprint 9 - 10: Solutions Architect + Scorekeeping Functionality + UX/UI improvements
 
 ## [Set of User Stories](https://github.com/christineylu/PythonCapstone/wiki/Set-of-User-Stories)
+
+## [Solutions Architecture](https://github.com/christineylu/PythonCapstone/wiki/Solutions-Architecture)
