@@ -28,15 +28,19 @@
 - User score to persist and tally
 - Game instance to persist
 # Mapping required: 
-- Card Type 1: 1k Unit $500 +5 points (Total: )
-- Card Type 2: 25k Unit $200 +4 points (Total: )
-- Card Type 3: 100k Unit $180 +3 points (Total: )
-- Card Type 4: 500k Unit $150 +2 points (Total: )
-- Card Type 5: 1M+ Unit $100 +1 points (Total: )
-- Card Type 6: Negative points -1 points (Total: )
-- Card Type 7: Goat Multiplier $? 1 point for each card in your collection including this one, e.g. 1 point for 1 card, 4 points for 2 cards, 9 points for 3 cards in your collection (Total: 6)
-- Token Type 1: 
-- Token Type 2:
-- Token Type 3:
-- Token Type 4:
-- Token Type 5:
+**CARDS**
+- TOTAL CARDS: 86
+- Card Type 1: 1k Unit $500 +5 points (Total: 13)
+- Card Type 2: 25k Unit $200 +4 points (Total: 14)
+- Card Type 3: 100k Unit $180 +3 points (Total: 10)
+- Card Type 4: 500k Unit $150 +2 points (Total: 17)
+- Card Type 5: 1M+ Unit $100 +1 point (Total: 17)
+- Card Type 6: Negative points (Total: 3)
+- Card Type 7: Goat Multiplier $? 1 point for each card in your collection including this one, e.g. 1 point for 1 card, 4 points for 2 cards, 9 points for 3 cards in your collection (Total: 8)
+**TOKENS**
+- Token Type 1: +1 point for specific sneaker type (Total: 5)   
+- Token Type 2: Reshuffle position of sneakers on the game board (Total: 5)   
+- Token Type 3: Move position of a specific sneaker forwards (Total: 5)   
+- Token Type 4: Move position of a specific sneaker backwards (Total: 5)   
+- Token Type 5: Discard sneaker cards on the game board (Total: 5)  
+- Token Type 6: Discard token cards and draw new ones (Total: 1)
