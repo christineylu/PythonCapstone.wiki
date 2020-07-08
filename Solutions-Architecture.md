@@ -27,3 +27,16 @@
 - User instance to persist
 - User score to persist and tally
 - Game instance to persist
+# Mapping required: 
+- Card Type 1: 1k Unit $500 +5 points (Total: )
+- Card Type 2: 25k Unit $200 +4 points (Total: )
+- Card Type 3: 100k Unit $180 +3 points (Total: )
+- Card Type 4: 500k Unit $150 +2 points (Total: )
+- Card Type 5: 1M+ Unit $100 +1 points (Total: )
+- Card Type 6: Negative points -1 points (Total: )
+- Card Type 7: Goat Multiplier $? 1 point for 1 card, 4 points for 2 cards, 9 points for 3 cards in your collection (Total: 3)
+- Token Type 1: 
+- Token Type 2:
+- Token Type 3:
+- Token Type 4:
+- Token Type 5:
