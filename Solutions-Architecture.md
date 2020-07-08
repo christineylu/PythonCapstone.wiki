@@ -35,6 +35,7 @@
 - UNIT TYPE
 - POINT VALUE
 - POSITION ON GAME BOARD
+
 **CARDS**
 - TOTAL CARDS: 86
 - Card Type 1: 1k Unit +5 points (Total: 13)
@@ -44,6 +45,7 @@
 - Card Type 5: 1M+ Unit +1 point (Total: 17)
 - Card Type 6: Fake Unit Negative points (Total: 3)
 - Card Type 7: Goat Multiplier $? 1 point for each card in your collection including this one, e.g. 1 point for 1 card, 4 points for 2 cards, 9 points for 3 cards in your collection (Total: 8)
+
 **TOKENS**
 - Token Type 1: +1 point for specific sneaker type (Total: 5)   
 - Token Type 2: Reshuffle position of sneakers on the game board (Total: 5)   
