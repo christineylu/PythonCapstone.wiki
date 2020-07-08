@@ -10,7 +10,7 @@ An MVP version of this game will allow users to deal the set of cards, persist t
 * Score the most points to win at the End of the game.
 * Player order randomized at the beginning of the game (top-down, reset).
 * Each player draws randomly x3 Tokens to begin the game.
-**TURNS:**
+* **TURNS:**
 * Each player has only x2 options: Pass or play x1 Token. 
 * Player must then collect the sneaker on launch day (#1 position below) at the end of their turn.
 * Player will collect a new Token at the end of each turn.
