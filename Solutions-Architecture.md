@@ -30,6 +30,17 @@
 - Game instance to persist
 - Cards on board to tag with temporary position
 
+# FRONTEND INTERACTIONS: 
+- x1 Round = x15 Sneaker Cards on game board
+- x5 Rounds = End of the game
+- Score tallies at the end of each round
+- Each player draws randomly x3 Tokens to begin the game
+
+# USER INTERACTIONS: 
+- Each player has only x2 options: Pass or play x1 Token 
+- Player must then collect the sneaker on launch day (#1 position in frame) at the end of their turn
+- Player collects a new Token at the end of each turn
+
 # Mapping required: 
 **TAGGING**
 - UNIT TYPE
