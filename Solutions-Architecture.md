@@ -34,7 +34,7 @@
 - Card Type 4: 500k Unit $150 +2 points (Total: )
 - Card Type 5: 1M+ Unit $100 +1 points (Total: )
 - Card Type 6: Negative points -1 points (Total: )
-- Card Type 7: Goat Multiplier $? 1 point for 1 card, 4 points for 2 cards, 9 points for 3 cards in your collection (Total: 3)
+- Card Type 7: Goat Multiplier $? 1 point for each card in your collection including this one, e.g. 1 point for 1 card, 4 points for 2 cards, 9 points for 3 cards in your collection (Total: 6)
 - Token Type 1: 
 - Token Type 2:
 - Token Type 3:
