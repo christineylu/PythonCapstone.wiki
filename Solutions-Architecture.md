@@ -11,5 +11,5 @@ Frontend: HTML
 - Cards positioned on screen: CLIENT SERVER to receive BACKEND CALL for **TOKEN CARDS** action
 
 Backend: Python
-- Cards remaining: Sneaker cards (random) distributed to game board
-- Token card: Token cards (random) in action pile distributed to each player at the beginning of each turn
+- Cards remaining: Sneaker cards (random) distributed to game board from static IMAGES
+- Token card: Token cards (random) in action pile distributed to each player at the beginning of each turn from static IMAGES
