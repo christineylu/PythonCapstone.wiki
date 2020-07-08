@@ -12,6 +12,7 @@
 - Background template with positions to insert cards: Static board
 - Cards drawn: BACKEND call to **CARDS REMAINING** to put onto game board
 - Cards positioned on screen: CLIENT SERVER to receive BACKEND CALL for **TOKEN CARDS** action
+- Cards to update position during each player's turn
 
 # Backend: Python
 - Cards remaining: Sneaker cards (random) distributed to game board from static **IMAGES** folder
@@ -27,15 +28,21 @@
 - User instance to persist
 - User score to persist and tally
 - Game instance to persist
+- Cards on board to tag with temporary position
+
 # Mapping required: 
+**TAGGING**
+- UNIT TYPE
+- POINT VALUE
+- POSITION ON GAME BOARD
 **CARDS**
 - TOTAL CARDS: 86
-- Card Type 1: 1k Unit $500 +5 points (Total: 13)
-- Card Type 2: 25k Unit $200 +4 points (Total: 14)
-- Card Type 3: 100k Unit $180 +3 points (Total: 10)
-- Card Type 4: 500k Unit $150 +2 points (Total: 17)
-- Card Type 5: 1M+ Unit $100 +1 point (Total: 17)
-- Card Type 6: Negative points (Total: 3)
+- Card Type 1: 1k Unit +5 points (Total: 13)
+- Card Type 2: 25k Unit +4 points (Total: 14)
+- Card Type 3: 100k Unit +3 points (Total: 10)
+- Card Type 4: 500k Unit +2 points (Total: 17)
+- Card Type 5: 1M+ Unit +1 point (Total: 17)
+- Card Type 6: Fake Unit Negative points (Total: 3)
 - Card Type 7: Goat Multiplier $? 1 point for each card in your collection including this one, e.g. 1 point for 1 card, 4 points for 2 cards, 9 points for 3 cards in your collection (Total: 8)
 **TOKENS**
 - Token Type 1: +1 point for specific sneaker type (Total: 5)   
