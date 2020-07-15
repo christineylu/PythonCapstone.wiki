@@ -1,5 +1,5 @@
 ![Arch](https://reinvently.com/wp-content/uploads/2019/08/scheme.jpg)
-![SA] (https://i.postimg.cc/hvDd5d0k/IMG-0728.jpg)
+![SA](https://i.postimg.cc/hvDd5d0k/IMG-0728.jpg)
 
 # Client server: Collect data / receive results
 - Action Card: BACKEND call to **TOKEN CARDS**
