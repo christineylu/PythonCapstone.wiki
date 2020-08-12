@@ -6,18 +6,10 @@ An MVP version of this game will allow users to deal the set of cards, persist t
 
 ![](https://i.postimg.cc/cLGhj8gK/Screen-Shot-2020-06-17-at-9-14-07-AM.png)
 # HOW TO PLAY:
-* x1 Round = x15 Drops. x5 Rounds = End of the game.
-* Score the most points to win at the End of the game.
-* Player order randomized at the beginning of the game (top-down, reset).
-* Each player draws randomly x3 Tokens to begin the game.
-# **TURNS:**
-* Each player has only x2 options: Pass or play x1 Token. 
-* Player must then collect the sneaker on launch day (#1 position below) at the end of their turn.
-* Player will collect a new Token at the end of each turn.
-# CARD TYPES:
-![](https://i.postimg.cc/pdswKLyG/Picture1.png)
-![](https://i.postimg.cc/kXNhxgpQ/Picture2.png)
-![](https://i.postimg.cc/d3P4ybRN/Picture3.png)
+* After your cards are dealt to you, select the best sneaker you believe will beat your opponent.
+* Diamonds trumps Fire
+* Fire burns Money
+* Money bests Diamonds
 
 
 ----
