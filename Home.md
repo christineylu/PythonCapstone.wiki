@@ -6,7 +6,7 @@ An MVP version of this game will allow users to deal the set of cards, persist t
 
 ![](https://i.postimg.cc/cLGhj8gK/Screen-Shot-2020-06-17-at-9-14-07-AM.png)
 # HOW TO PLAY:
-* After your cards are dealt to you, select the best sneaker you believe will beat your opponent.
+After your cards are dealt to you, select the best sneaker you believe will beat your opponent.
 * Diamonds trumps Fire
 * Fire burns Money
 * Money bests Diamonds
