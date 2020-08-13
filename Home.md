@@ -15,6 +15,7 @@ After your cards are dealt to you, select the best sneaker you believe will beat
 ----
 ## [Sprint Planning Overview](https://github.com/christineylu/PythonCapstone/wiki/Sprint-Planning-Overview)
 * Sprint 1 - 2: MVP Planning and outline
+> * [QSG 0100](https://github.com/christineylu/PythonCapstone/wiki/QSG-0100)
 * Sprint 3 - 4: Solutions Architect + Web App + UX/UI
 * Sprint 5 - 6: Solutions Architect + UX/UI improvements
 * Sprint 7 - 8: Solutions Architect + UX/UI improvements + Player Functionality
