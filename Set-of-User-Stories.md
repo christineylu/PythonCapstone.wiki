@@ -1,3 +1,5 @@
+## **NOTE** THIS HAS BEEN MOVED TO V1 - use this link for [MVP USER STORIES](https://github.com/christineylu/PythonCapstone/wiki)
+
 # Set of user stories to achieve MVP
 
 # Outcome
