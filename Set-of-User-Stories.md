@@ -1,4 +1,4 @@
-## **NOTE** THIS HAS BEEN MOVED TO V1 - use this link for [MVP USER STORIES](https://github.com/christineylu/PythonCapstone/wiki)
+## **NOTE** THIS HAS BEEN MOVED TO V1 - use this link for [MVP USER STORIES & SPRINT PLANS](https://github.com/christineylu/PythonCapstone/wiki)
 
 ----
 ***
