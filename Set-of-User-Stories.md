@@ -1,6 +1,9 @@
 ## **NOTE** THIS HAS BEEN MOVED TO V1 - use this link for [MVP USER STORIES](https://github.com/christineylu/PythonCapstone/wiki)
 
-# Set of user stories to achieve MVP
+----
+***
+
+# Set of user stories to achieve V1
 
 # Outcome
 An MVP solution that will allow multiple users to play the Quarantine Sneaker Game.
